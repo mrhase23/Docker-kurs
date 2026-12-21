@@ -21,10 +21,32 @@ Wenn ich auf einem Linux-Rechner ein Windows-Programm ausführen möchte oder ei
 Öffne https://hub.docker.com und such nach `nginx`.
 
 1. Woran erkennst du ein offizielles Image („Docker Official Image“)? Warum ist das wichtig?
+
+An der Kennzeichnung „Docker Official Image“.
+
+Das ist wichtig, weil die offizielle Images:
+- Regelmäßig aktualisiert werden.
+- Von Docker geprüft werden.
+- Eine ausführliche Dokumentation besitzen.
+- Bestimmte Qualitäts- und Sicherheitsstandards erfüllen.
+
 2. Wie oft wurde nginx heruntergeladen?
+
+über 1 Milliarde mal 
+
 3. Such zusätzlich nach `mariadb` und `wordpress`. Sind das auch offizielle Images?
+
+Ja es sind auch offizielle Images
+
 4. Such nach einem Image, das kein offizielles ist. Woran erkennst du den Unterschied?
+
+- Die Kennzeichnung "Docker Offical Image" fehlt
+- Der Name des Herausgebers steht vor dem Image-Namen
+
+
 5. Öffne die Seite des offiziellen nginx-Images und such den Abschnitt „How to use this image“. Was steht dort?
+
+Dort wird anhand von Beispielen erklärt, wie man das Image verwendet. Einrichtung,Änderungen etc.
 
 ## Teil C: Tags und Versionen
 
