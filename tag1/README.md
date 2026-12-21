@@ -63,8 +63,25 @@ Ein Image-Name besteht aus Name und Tag, getrennt durch einen Doppelpunkt: `ngin
    ```
 
 3. Welche Variante ist am kleinsten? Was bedeutet „alpine“? Zusatzfrage: Warum kann ich nicht immer Alpine "Mini Linux" nehmen, ist doch viel kleiner..
+
+nginx:1.27-alpine ist die kleinste Variante. 
+Alpine ist eine besonders kleine Linux-Distribution die nur das nötigste enthält
+
+zusatz:
+Nicht alle Programme sind mit Alpine kompatible
+Einige Werkzeuge/Bibliotheken fehlen standardmäßig
+
+
 4. Eine Versionsnummer wie `1.27.3` hat drei Teile. Was könnten die bedeuten?
+
+1 = Hauptversion - Große und grundlegende Änderungen
+27 = Nebenversion - Neue Funktionen und Erweiterungen 
+3 = Korrekturversion - Fehlerbehebung und Sicherheitsupdates
+
 5. Ein Kollege schreibt in alle Anleitungen nur `nginx` ohne Tag. Welches Problem bekommt er in einem Jahr?
+
+Docker verwendet automatisch den Tag latest. Dieser kann in einem Jahr auf eine andere Version verweisen.
+Dadurch kann die Anleitung später nicht mehr funktionieren, weil Funktionen/Konfigurationen inkompatibel werden.
 
 ## Teil D: Der erste Test
 
