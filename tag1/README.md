@@ -75,7 +75,9 @@ Einige Werkzeuge/Bibliotheken fehlen standardmäßig
 4. Eine Versionsnummer wie `1.27.3` hat drei Teile. Was könnten die bedeuten?
 
 1 = Hauptversion - Große und grundlegende Änderungen
+
 27 = Nebenversion - Neue Funktionen und Erweiterungen 
+
 3 = Korrekturversion - Fehlerbehebung und Sicherheitsupdates
 
 5. Ein Kollege schreibt in alle Anleitungen nur `nginx` ohne Tag. Welches Problem bekommt er in einem Jahr?
