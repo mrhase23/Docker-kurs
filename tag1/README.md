@@ -6,13 +6,15 @@ Arbeitet zu zweit. Füllt die Tabelle nach der Einführung aus. Danach vergleich
 
 | Frage | Virtuelle Maschine | Container |
 |---|---|---|
-| Hat ein eigenes, vollständiges Betriebssystem? | | |
-| Wie lange dauert der Start ungefähr? | | |
-| Wie groß ist so etwas ungefähr? | | |
-| Wie viele passen auf einen Rechner? | | |
-| Kann ein Windows-Programm auf einem Linux-Rechner laufen? | | |
+| Hat ein eigenes, vollständiges Betriebssystem? |Ja|Nein nutzt OS vom Host|
+| Wie lange dauert der Start ungefähr? |Sekunden bis minuten|millisekunden bis sekunden|
+| Wie groß ist so etwas ungefähr? |mehrere GB|wenige MB bis einige GB|
+| Wie viele passen auf einen Rechner? |Wenige bist ein paar|Sehr viele|
+| Kann ein Windows-Programm auf einem Linux-Rechner laufen? |Ja mit einer Win VM| Standartmäßig nein|
 
 Nennt eine Situation, in der ihr lieber eine VM nehmen würdet.
+
+Wenn ich auf einem Linux-Rechner ein Windows-Programm ausführen möchte oder einen Windows Server mit Active Directory zu Testzwecken einrichten möchte.
 
 ## Teil B: Docker Hub erkunden
 
